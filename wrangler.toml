@@ -36,8 +36,8 @@ mode = "smart"
 [[d1_databases]]
 binding = "DB"
 database_name = "lyrics"
-database_id = "7da5510e-b086-4d47-aae8-837936f9cdc6"
-preview_database_id = "a0e07b42-ba20-477e-88a3-59dc7d7c320a"
+database_id = "1f455a41-a965-416d-a5bb-be74e1efde0a"
+preview_database_id = "197255e4-b069-47be-b3ff-31cc626a7acf"
 
 # Bind an R2 Bucket. Use R2 to store arbitrarily large blobs of data, such as files.
 # Docs: https://developers.cloudflare.com/workers/wrangler/configuration/#r2-buckets
